@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Automated_QA_Task", "Automated_QA_Task\Automated_QA_Task.csproj", "{723702CC-2815-41C3-BDBB-BB3D4A563A11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{723702CC-2815-41C3-BDBB-BB3D4A563A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{723702CC-2815-41C3-BDBB-BB3D4A563A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{723702CC-2815-41C3-BDBB-BB3D4A563A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{723702CC-2815-41C3-BDBB-BB3D4A563A11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E45C33E-88B6-48FB-B687-05E3122DE5A7}
+	EndGlobalSection
+EndGlobal
